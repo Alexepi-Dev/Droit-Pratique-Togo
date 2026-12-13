@@ -1,0 +1,96 @@
+[
+  {
+    "id": "DEM-IMMATRICULATION-CNSS",
+    "categorie": "protection_sociale",
+    "titre": "Vérifier ou demander son immatriculation à la CNSS",
+    "institution": "Caisse Nationale de Sécurité Sociale (CNSS), selon le guide",
+    "resume": "Le guide décrit le délai qu'il attribue à l'employeur pour immatriculer un salarié et la possibilité pour le travailleur de demander lui-même son immatriculation après le délai qu'il indique.",
+    "etapes": [
+      "Vérifier les bulletins de paie pour repérer les retenues sociales et tout numéro d'assuré qui y figure.",
+      "Demander à l'employeur la confirmation de l'immatriculation et des cotisations.",
+      "Le guide indique que l'employeur doit immatriculer le salarié dans les 8 jours suivant l'embauche.",
+      "Si l'employeur ne l'a pas fait, le guide indique que le salarié peut demander directement son immatriculation après un délai d'un mois suivant l'embauche.",
+      "Le guide mentionne la consultation du relevé de carrière auprès d'un guichet de la CNSS ou sur cnss.tg ; ces modalités sont à confirmer auprès d'une source officielle."
+    ],
+    "documents": ["Pièce d'identité", "Bulletins de paie mentionnant les retenues sociales", "Éléments d'embauche disponibles"],
+    "lieu_a_confirmer": true,
+    "mots_cles": ["CNSS", "immatriculation", "pas déclaré", "mon patron ne m'a pas déclaré", "cotisations sociales", "relevé de carrière", "retraite", "bulletin de paie", "sécurité sociale"],
+    "recours": [
+      "Employeur : demander confirmation de l'immatriculation et des cotisations",
+      "CNSS : démarche d'immatriculation ou vérification rapportée par le guide (lieu à confirmer)"
+    ],
+    "preuves": ["Bulletins de paie et retenues sociales", "Éléments d'embauche", "Réponse éventuelle de l'employeur"],
+    "base_legale": [
+      {
+        "texte": "Loi n° 2011-006 du 21 février 2011 portant Code de sécurité sociale",
+        "articles": ["9"],
+        "statut": "verified"
+      }
+    ],
+    "delais": [
+      {
+        "libelle": "Immatriculation du salarié par l'employeur après l'embauche",
+        "valeur": "8 jours",
+        "reference": "Art. 9 de la Loi n° 2011-006",
+        "statut": "verified"
+      },
+      {
+        "libelle": "Délai après lequel le travailleur peut demander directement son immatriculation, selon le guide",
+        "valeur": "1 mois après l'embauche",
+        "reference": "Art. 9 de la Loi n° 2011-006",
+        "statut": "verified"
+      }
+    ],
+    "fiches_liees": ["DEM-DROITS-AMU"],
+    "source": {
+      "validation_note": "Validation professionnelle signalée par l'utilisateur.",
+      "intitule": "Guide Pratique des Démarches en Droit du Travail et Protection Sociale (Togo)",
+      "pages": "Guide 1, p. 1 et 4"
+    },
+    "statut": "verified"
+  },
+  {
+    "id": "DEM-DROITS-AMU",
+    "categorie": "protection_sociale",
+    "titre": "Vérifier les conditions d'ouverture des droits à l'AMU",
+    "institution": "CNSS pour les travailleurs régis par le Code du travail ; INAM pour les agents publics, selon le guide",
+    "resume": "Le guide attribue la gestion de l'Assurance Maladie Universelle à la CNSS pour les travailleurs du secteur privé et assimilés, et à l'INAM pour les agents publics. Le contenu a été validé professionnellement, selon la confirmation de l'utilisateur.",
+    "etapes": [
+      "Identifier la catégorie de travail mentionnée par le guide afin de savoir quel organisme il désigne.",
+      "Le guide rapporte trois conditions d'ouverture des droits aux soins dans les formations sanitaires conventionnées : immatriculation préalable à la CNSS, période de carence et versement régulier des cotisations.",
+      "Le guide indique une période de carence de 3 mois à compter de l'immatriculation.",
+      "Confirmer les conditions et les modalités en vigueur auprès d'une source officielle avant d'engager une démarche."
+    ],
+    "documents": [],
+    "lieu_a_confirmer": true,
+    "mots_cles": ["AMU", "assurance maladie", "maladie universelle", "INAM", "CNSS", "carence", "soins", "cotisations", "couverture santé", "mes droits maladie"],
+    "recours": ["CNSS ou INAM selon la catégorie désignée par le guide (organisme et lieu à confirmer)"],
+    "preuves": ["Immatriculation préalable à la CNSS", "Versement régulier des cotisations, conditions rapportées par le guide"],
+    "base_legale": [
+      {
+        "texte": "Loi n° 2021-022 instituant l'Assurance Maladie Universelle",
+        "articles": [],
+        "statut": "verified"
+      },
+      {
+        "texte": "Décret n° 2023-097/PR mentionné par le guide",
+        "articles": [],
+        "statut": "verified"
+      }
+    ],
+    "delais": [
+      {
+        "libelle": "Période de carence avant ouverture des droits aux soins, selon le guide",
+        "valeur": "3 mois à compter de l'immatriculation",
+        "statut": "verified"
+      }
+    ],
+    "fiches_liees": ["DEM-IMMATRICULATION-CNSS"],
+    "source": {
+      "validation_note": "Validation professionnelle signalée par l'utilisateur.",
+      "intitule": "Guide Pratique des Démarches en Droit du Travail et Protection Sociale (Togo)",
+      "pages": "Guide 1, p. 1 et 4"
+    },
+    "statut": "verified"
+  }
+]

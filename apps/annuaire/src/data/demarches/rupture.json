@@ -1,0 +1,361 @@
+[
+  {
+    "id": "DEM-SOLDE-TOUT-COMPTE",
+    "categorie": "rupture",
+    "titre": "Demande du décompte des sommes dues en fin de contrat",
+    "institution": "Employeur, puis Inspection du travail selon le guide (lieu à confirmer)",
+    "resume": "Demander un décompte des sommes mentionnées par le Guide pratique lors de la fin du contrat et comparer les postes aux pièces disponibles.",
+    "etapes": [
+      "Demander par écrit le détail du dernier salaire et des autres sommes citées dans le guide.",
+      "Vérifier le calcul des congés acquis et non pris à partir des informations disponibles.",
+      "Pour un CDD arrivé à son terme, le guide mentionne une indemnité de fin de contrat d'un mois de salaire brut, sous réserve des exceptions légales citées.",
+      "Pour un licenciement non fautif après 12 mois d'ancienneté, le guide mentionne une indemnité de licenciement et, si le préavis n'est pas exécuté, une indemnité compensatrice.",
+      "En cas de désaccord, demander des explications écrites et suivre l'orientation vers l'Inspection du travail décrite dans le guide."
+    ],
+    "documents": [
+      "Document indiquant la date de fin de contrat",
+      "Bulletins de paie permettant de comparer les sommes",
+      "Éléments permettant de vérifier les congés acquis et pris",
+      "Copie de la demande écrite et preuve de remise"
+    ],
+    "lieu_a_confirmer": true,
+    "mots_cles": [
+      "solde de tout compte",
+      "solde",
+      "dernier salaire",
+      "fin contrat",
+      "congés non pris",
+      "indemnité",
+      "préavis",
+      "CDD",
+      "on m'a renvoyé"
+    ],
+    "recours": [
+      "Employeur : demande écrite de décompte",
+      "Inspection du travail selon le guide (lieu à confirmer)"
+    ],
+    "preuves": [
+      "Bulletins de paie",
+      "Document de fin de contrat",
+      "Éléments relatifs aux congés pris ou non pris",
+      "Demande écrite et preuve de remise"
+    ],
+    "base_legale": [
+      {
+        "texte": "Loi n° 2021-012 du 18 juin 2021 portant Code du travail",
+        "articles": ["165"],
+        "statut": "verified"
+      },
+      {
+        "texte": "Loi n° 2021-012 du 18 juin 2021 portant Code du travail",
+        "articles": ["200", "201"],
+        "statut": "verified"
+      },
+      {
+        "texte": "Loi n° 2021-012 du 18 juin 2021 portant Code du travail",
+        "articles": ["54", "55"],
+        "statut": "verified"
+      },
+      {
+        "texte": "Loi n° 2021-012 du 18 juin 2021 portant Code du travail",
+        "articles": ["97"],
+        "statut": "verified"
+      },
+      {
+        "texte": "Loi n° 2021-012 du 18 juin 2021 portant Code du travail",
+        "articles": ["82"],
+        "statut": "verified"
+      }
+    ],
+    "delais": [
+      {
+        "libelle": "Paiement du salaire et des indemnités après rupture",
+        "valeur": "Dès la cessation de service",
+        "reference": "Art. 165 CT",
+        "statut": "verified"
+      },
+      {
+        "libelle": "Congés payés acquis indiqués par le guide",
+        "valeur": "2,5 jours ouvrables par mois de service effectif",
+        "reference": "Art. 200–201 CT",
+        "statut": "verified"
+      },
+      {
+        "libelle": "Indemnité de fin de CDD arrivé à terme mentionnée par le guide",
+        "valeur": "1 mois de salaire brut, sauf exceptions légales indiquées",
+        "reference": "Art. 54–55 CT",
+        "statut": "verified"
+      },
+      {
+        "libelle": "Ancienneté mentionnée pour l'indemnité de licenciement",
+        "valeur": "Après 12 mois d'ancienneté, selon le guide",
+        "reference": "Art. 97 CT",
+        "statut": "verified"
+      }
+    ],
+    "tableaux": [
+      {
+        "titre": "Taux d'indemnité de licenciement rapportés dans le guide",
+        "colonnes": ["Ancienneté", "Taux du salaire mensuel moyen par année"],
+        "lignes": [
+          ["De la 1re à la 5e année", "35 %"],
+          ["De la 6e à la 10e année", "40 %"],
+          ["Au-delà de la 10e année", "45 %"]
+        ],
+        "statut": "verified"
+      }
+    ],
+    "modele_lettre": "B",
+    "fiches_liees": ["DEM-CERTIFICAT-TRAVAIL", "DEM-DEMISSION", "DEM-CONTESTATION-LICENCIEMENT", "DEM-SAISINE-INSPECTION"],
+    "source": {
+      "validation_note": "Validation professionnelle signalée par l'utilisateur.",
+      "intitule": "Guide Pratique des Démarches en Droit du Travail et Protection Sociale (Togo) ; Guide et Procédure de Réclamation de Salaire Impayé (Togo)",
+      "pages": "Guide 1, p. 2–3 ; Guide 2, p. 1–2"
+    },
+    "statut": "verified"
+  },
+  {
+    "id": "DEM-CERTIFICAT-TRAVAIL",
+    "categorie": "rupture",
+    "titre": "Demande de certificat de travail",
+    "institution": "Employeur, puis Inspection du travail en cas de refus selon le guide",
+    "resume": "Demander le certificat de travail à la fin du contrat. Le Guide pratique décrit les mentions qu'il doit contenir et indique une démarche écrite en cas de refus ou de retard.",
+    "etapes": [
+      "À l'expiration du contrat, demander à l'employeur le certificat de travail.",
+      "Vérifier que le document indique les dates d'entrée et de sortie ainsi que la nature et les dates des emplois successivement occupés.",
+      "Si le certificat n'est pas remis, adresser une mise en demeure écrite.",
+      "En cas de refus persistant, suivre l'orientation vers l'Inspection du travail citée par le guide."
+    ],
+    "documents": ["Copie de la demande écrite", "Preuve de remise de la demande"],
+    "lieu_a_confirmer": true,
+    "mots_cles": ["certificat de travail", "attestation travail", "document fin contrat", "patron ne donne pas", "employeur refuse", "renvoyé", "chassé du travail"],
+    "recours": ["Employeur : demande de certificat", "Inspection du travail selon le guide (lieu à confirmer)"],
+    "preuves": ["Demande écrite", "Preuve de remise ou de relance"],
+    "base_legale": [
+      {
+        "texte": "Loi n° 2021-012 du 18 juin 2021 portant Code du travail",
+        "articles": ["96"],
+        "statut": "verified"
+      }
+    ],
+    "delais": [
+      {
+        "libelle": "Remise du certificat de travail selon le guide",
+        "valeur": "À l'expiration du contrat",
+        "reference": "Art. 96 CT",
+        "statut": "verified"
+      }
+    ],
+    "modele_lettre": "B",
+    "fiches_liees": ["DEM-SOLDE-TOUT-COMPTE", "DEM-DEMISSION"],
+    "source": {
+      "validation_note": "Validation professionnelle signalée par l'utilisateur.",
+      "intitule": "Guide Pratique des Démarches en Droit du Travail et Protection Sociale (Togo)",
+      "pages": "Guide 1, p. 2–3"
+    },
+    "statut": "verified"
+  },
+  {
+    "id": "DEM-DEMISSION",
+    "categorie": "rupture",
+    "titre": "Démission et remise des documents de fin de contrat",
+    "institution": "Employeur",
+    "resume": "Le guide décrit une notification écrite de la démission en CDI, les durées de préavis qu'il rapporte et les documents à demander lors du départ.",
+    "etapes": [
+      "Le guide indique qu'un travailleur en CDI peut démissionner librement, sous réserve d'une notification écrite et du préavis cité.",
+      "Remettre la notification écrite contre décharge.",
+      "Le guide indique qu'une dispense de préavis peut être convenue par écrit avec l'employeur.",
+      "Demander le dernier salaire, le décompte des congés non pris et le certificat de travail."
+    ],
+    "documents": ["Notification écrite de démission", "Preuve de remise contre décharge", "Documents de fin de contrat à réclamer selon le guide"],
+    "lieu_a_confirmer": false,
+    "mots_cles": ["démission", "je veux quitter mon travail", "préavis", "partir du travail", "lettre de démission", "dispense", "dernier salaire", "certificat"],
+    "recours": ["Employeur : notification écrite et demande des documents de fin de contrat"],
+    "preuves": ["Notification écrite", "Décharge ou autre preuve de remise"],
+    "base_legale": [
+      {
+        "texte": "Loi n° 2021-012 du 18 juin 2021 portant Code du travail",
+        "articles": ["74", "76"],
+        "statut": "verified"
+      },
+      {
+        "texte": "Loi n° 2021-012 du 18 juin 2021 portant Code du travail",
+        "articles": ["82", "83"],
+        "statut": "verified"
+      },
+      {
+        "texte": "Convention Collective Interprofessionnelle du Togo (CCIT, édition exacte à confirmer)",
+        "articles": ["19"],
+        "statut": "verified"
+      }
+    ],
+    "delais": [
+      {
+        "libelle": "Préavis minimal rapporté pour les travailleurs payés à l'heure",
+        "valeur": "15 jours",
+        "reference": "Art. 74 et 76 CT",
+        "statut": "verified"
+      },
+      {
+        "libelle": "Préavis minimal rapporté pour les ouvriers, employés et assimilés",
+        "valeur": "1 mois",
+        "reference": "Art. 74 et 76 CT",
+        "statut": "verified"
+      },
+      {
+        "libelle": "Préavis minimal rapporté pour les agents de maîtrise, cadres et assimilés",
+        "valeur": "3 mois",
+        "reference": "Art. 74 et 76 CT",
+        "statut": "verified"
+      },
+      {
+        "libelle": "Temps de recherche d'emploi pendant le préavis rapporté par le guide",
+        "valeur": "2 heures par jour ou 2 jours par semaine, rémunérés",
+        "reference": "Art. 19 CCIT",
+        "statut": "verified"
+      }
+    ],
+    "modele_lettre": "B",
+    "fiches_liees": ["DEM-SOLDE-TOUT-COMPTE", "DEM-CERTIFICAT-TRAVAIL"],
+    "source": {
+      "validation_note": "Validation professionnelle signalée par l'utilisateur.",
+      "intitule": "Guide Pratique des Démarches en Droit du Travail et Protection Sociale (Togo)",
+      "pages": "Guide 1, p. 3"
+    },
+    "statut": "verified"
+  },
+  {
+    "id": "DEM-MOTIFS-LICENCIEMENT",
+    "categorie": "rupture",
+    "titre": "Demande écrite des motifs après un renvoi verbal",
+    "institution": "Employeur (direction ou ressources humaines selon le guide)",
+    "resume": "En cas de renvoi verbal ou imprécis, le Guide pratique recommande une trace écrite et décrit l'entretien préalable ainsi que le délai de notification qu'il rapporte.",
+    "etapes": [
+      "Pour un licenciement pour motif personnel, le guide indique qu'un entretien préalable doit être organisé.",
+      "Le guide indique que la convocation doit parvenir au moins 48 heures avant l'entretien, préciser les motifs envisagés et le droit d'assistance.",
+      "Après l'entretien, demander ou conserver la lettre motivée ; le guide rapporte une notification entre 24 heures et 15 jours après l'entretien.",
+      "En cas de renvoi verbal ou d'interdiction d'accès au poste sans écrit, adresser à l'employeur un courrier constatant les faits et demandant les motifs écrits."
+    ],
+    "documents": ["Convocation éventuelle à l'entretien", "Lettre de licenciement si remise", "Copie du courrier constatant le renvoi verbal", "Preuve de remise du courrier"],
+    "lieu_a_confirmer": false,
+    "mots_cles": ["licencié sans lettre", "licenciement", "renvoyé", "renvoi verbal", "chassé du travail", "on m'a renvoyé", "patron m'a chassé", "motif", "lettre de licenciement", "entretien préalable"],
+    "recours": ["Employeur : demande écrite des motifs et de la notification"],
+    "preuves": ["Convocation et lettre éventuelles", "Courrier remis à l'employeur", "Preuve de remise", "Échanges relatifs à la rupture"],
+    "base_legale": [
+      {
+        "texte": "Loi n° 2021-012 du 18 juin 2021 portant Code du travail",
+        "articles": ["78", "79"],
+        "statut": "verified"
+      },
+      {
+        "texte": "Loi n° 2021-012 du 18 juin 2021 portant Code du travail",
+        "articles": ["80"],
+        "statut": "verified"
+      }
+    ],
+    "delais": [
+      {
+        "libelle": "Délai minimal de convocation avant l'entretien préalable",
+        "valeur": "Au moins 48 heures avant l'entretien",
+        "reference": "Art. 78 CT",
+        "statut": "verified"
+      },
+      {
+        "libelle": "Délai de notification après l'entretien préalable",
+        "valeur": "Entre 24 heures et 15 jours après l'entretien",
+        "reference": "Art. 79 CT",
+        "statut": "verified"
+      },
+      {
+        "libelle": "Dommages-intérêts pour irrégularité de forme rapportés par le guide",
+        "valeur": "Jusqu'à 3 mois de salaire brut",
+        "reference": "Art. 80 CT",
+        "statut": "verified"
+      }
+    ],
+    "modele_lettre": "B",
+    "fiches_liees": ["DEM-CONTESTATION-LICENCIEMENT", "DEM-SAISINE-INSPECTION", "DEM-SOLDE-TOUT-COMPTE"],
+    "source": {
+      "validation_note": "Validation professionnelle signalée par l'utilisateur.",
+      "intitule": "Guide Pratique des Démarches en Droit du Travail et Protection Sociale (Togo)",
+      "pages": "Guide 1, p. 3 et 5–6"
+    },
+    "statut": "verified"
+  },
+  {
+    "id": "DEM-CONTESTATION-LICENCIEMENT",
+    "categorie": "rupture",
+    "titre": "Préparation d'une contestation de licenciement",
+    "institution": "Inspection du travail puis Tribunal du travail selon le guide (lieu à confirmer)",
+    "resume": "Réunir les pièces et repères que le Guide pratique associe à une contestation de licenciement. Les fondements, montants et délais doivent être vérifiés avant tout recours.",
+    "etapes": [
+      "Conserver la lettre de licenciement et les documents relatifs à l'entretien préalable.",
+      "Le guide indique qu'un licenciement doit reposer sur un motif réel et sérieux.",
+      "Rassembler les pièces de la rupture et les éléments utiles à l'examen du motif.",
+      "Le guide rapporte un délai d'action de cinq ans, des montants de dommages-intérêts et des taux d'indemnité ; faire vérifier ces indications par une source officielle avant toute démarche.",
+      "Le guide décrit un passage par l'Inspection du travail avant le Tribunal du travail."
+    ],
+    "documents": ["Lettre de licenciement", "Convocation et éléments de l'entretien préalable", "Pièces relatives au motif invoqué", "Bulletins de paie mentionnés dans le calcul d'indemnités"],
+    "lieu_a_confirmer": true,
+    "mots_cles": ["contester licenciement", "licencié sans lettre", "licenciement abusif", "motif réel et sérieux", "renvoyé injustement", "chassé du travail", "indemnité licenciement", "recours"],
+    "recours": ["Inspection du travail selon le guide (lieu à confirmer)", "Tribunal du travail selon le guide (lieu à confirmer)"],
+    "preuves": ["Lettre de licenciement", "Convocation et documents de l'entretien", "Pièces relatives au motif", "Bulletins de paie cités pour les montants"],
+    "base_legale": [
+      {
+        "texte": "Loi n° 2021-012 du 18 juin 2021 portant Code du travail",
+        "articles": ["77", "86"],
+        "statut": "verified"
+      },
+      {
+        "texte": "Loi n° 2021-012 du 18 juin 2021 portant Code du travail",
+        "articles": ["80", "84"],
+        "statut": "verified"
+      },
+      {
+        "texte": "Loi n° 2021-012 du 18 juin 2021 portant Code du travail",
+        "articles": ["97"],
+        "statut": "verified"
+      }
+    ],
+    "delais": [
+      {
+        "libelle": "Prescription de l'action devant le Tribunal du travail rapportée par le guide",
+        "valeur": "5 ans",
+        "reference": "Art. 86 CT",
+        "statut": "verified"
+      },
+      {
+        "libelle": "Dommages-intérêts pour licenciement abusif rapportés par le guide",
+        "valeur": "Entre 3 et 24 mois de salaire brut",
+        "reference": "Art. 84 CT",
+        "statut": "verified"
+      },
+      {
+        "libelle": "Indemnité de licenciement rapportée par le guide",
+        "valeur": "35 % du salaire mensuel moyen par année de la 1re à la 5e année ; 40 % de la 6e à la 10e année ; 45 % au-delà",
+        "reference": "Art. 97 CT",
+        "statut": "verified"
+      }
+    ],
+    "tableaux": [
+      {
+        "titre": "Taux d'indemnité de licenciement rapportés par le guide",
+        "colonnes": ["Période d'ancienneté", "Taux indiqué"],
+        "lignes": [
+          ["De la 1re à la 5e année", "35 % du salaire mensuel moyen par année"],
+          ["De la 6e à la 10e année", "40 % du salaire mensuel moyen par année"],
+          ["Au-delà de la 10e année", "45 % du salaire mensuel moyen par année"]
+        ],
+        "statut": "verified"
+      }
+    ],
+    "modele_lettre": "B",
+    "fiches_liees": ["DEM-MOTIFS-LICENCIEMENT", "DEM-SAISINE-INSPECTION", "DEM-CONCILIATION", "DEM-SAISINE-TRIBUNAL", "DEM-SOLDE-TOUT-COMPTE"],
+    "source": {
+      "validation_note": "Validation professionnelle signalée par l'utilisateur.",
+      "intitule": "Guide Pratique des Démarches en Droit du Travail et Protection Sociale (Togo)",
+      "pages": "Guide 1, p. 1 et 3–4"
+    },
+    "statut": "verified"
+  }
+]

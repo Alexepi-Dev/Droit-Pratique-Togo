@@ -1,0 +1,273 @@
+[
+  {
+    "id": "DEM-SALAIRE-IMPAYE",
+    "categorie": "remuneration",
+    "titre": "Réclamation écrite pour salaire impayé",
+    "institution": "Employeur, puis Inspection du travail et Tribunal du travail selon les guides (lieu à confirmer)",
+    "resume": "Préparer une réclamation écrite pour des salaires échus non versés, réunir les preuves de la relation de travail et du montant dû, puis suivre les étapes indiquées dans les guides.",
+    "etapes": [
+      "Établir mois par mois le salaire dû, les acomptes reçus et le solde impayé.",
+      "Rassembler les preuves de l'embauche, du travail effectué, de la rémunération convenue et des paiements antérieurs.",
+      "Rédiger la réclamation en deux exemplaires, chiffrer les arriérés et demander leur règlement.",
+      "Remettre le courrier contre décharge. En cas de refus, le guide mentionne un témoin, un courriel traçable ou une signification par commissaire de justice.",
+      "Le Guide de réclamation indique un délai généralement compris entre 8 et 15 jours calendaires. En l'absence de règlement, il décrit une saisine de l'Inspection du travail, puis du Tribunal du travail après la conciliation."
+    ],
+    "documents": [
+      "Contrat de travail, lettre d'engagement ou autre preuve de l'embauche",
+      "Bulletins de paie antérieurs",
+      "Relevés bancaires ou historique de transferts mobiles (T-Money, Flooz)",
+      "Décompte mensuel des sommes dues, acomptes reçus et soldes impayés",
+      "Copie de la réclamation et preuve de sa remise ou de son envoi"
+    ],
+    "lieu_a_confirmer": true,
+    "mots_cles": [
+      "salaire impayé",
+      "pas payé",
+      "patron ne paie pas",
+      "employeur ne paie pas",
+      "patron",
+      "paie",
+      "paye",
+      "arriérés",
+      "réclamation",
+      "T-Money",
+      "Flooz",
+      "transfert mobile",
+      "bulletin"
+    ],
+    "recours": [
+      "Employeur : réclamation écrite",
+      "Inspection du travail du lieu d'exécution du travail, selon les guides et lieu à confirmer",
+      "Tribunal du travail après procès-verbal de non-conciliation, selon le guide"
+    ],
+    "preuves": [
+      "Lien de subordination et embauche : contrat, lettre d'engagement ou d'affectation, badge, fiche de poste, règlement intérieur et échanges confirmant l'embauche",
+      "Exécution du travail : plannings, feuilles de présence, courriels, rapports, instructions reçues et carnet personnel daté",
+      "Rémunération et arriérés : anciens bulletins, relevés bancaires ou historiques T-Money/Flooz et promesses écrites",
+      "Décompte : tableau mensuel des salaires dus, acomptes et soldes impayés",
+      "Témoins éventuels : identité des personnes pouvant attester du travail accompli"
+    ],
+    "base_legale": [
+      {
+        "texte": "Loi n° 2021-012 du 18 juin 2021 portant Code du travail",
+        "articles": ["37"],
+        "statut": "verified"
+      },
+      {
+        "texte": "Loi n° 2021-012 du 18 juin 2021 portant Code du travail",
+        "articles": ["40"],
+        "statut": "verified"
+      },
+      {
+        "texte": "Loi n° 2021-012 du 18 juin 2021 portant Code du travail",
+        "articles": ["163", "166"],
+        "statut": "verified"
+      },
+      {
+        "texte": "Loi n° 2021-012 du 18 juin 2021 portant Code du travail",
+        "articles": ["164", "165"],
+        "statut": "verified"
+      },
+      {
+        "texte": "Loi n° 2021-012 du 18 juin 2021 portant Code du travail",
+        "articles": ["172"],
+        "statut": "verified"
+      }
+    ],
+    "delais": [
+      {
+        "libelle": "Prescription de l'action en paiement du salaire",
+        "valeur": "5 ans à compter du jour où chaque salaire devient exigible",
+        "reference": "Art. 172 CT",
+        "statut": "verified"
+      },
+      {
+        "libelle": "Délai de règlement demandé dans la réclamation",
+        "valeur": "8 à 15 jours calendaires, délai généralement indiqué par le guide",
+        "statut": "verified"
+      }
+    ],
+    "tableaux": [
+      {
+        "titre": "Catégories de preuves citées pour une réclamation de salaire",
+        "colonnes": ["Catégorie", "Éléments cités dans le guide"],
+        "lignes": [
+          ["Lien de subordination et embauche", "Contrat, lettre d'engagement ou d'affectation, badge, fiche de poste, règlement intérieur, échanges écrits"],
+          ["Exécution effective du travail", "Plannings, feuilles de présence, courriels, rapports, instructions reçues, carnet personnel daté"],
+          ["Rémunération convenue et arriérés", "Anciens bulletins, relevés bancaires ou historiques T-Money/Flooz, promesses écrites"],
+          ["Décompte et témoins", "Tableau mensuel des sommes dues, acomptes et soldes ; identité des témoins éventuels"]
+        ],
+        "statut": "verified"
+      }
+    ],
+    "modele_lettre": "A",
+    "fiches_liees": [
+      "DEM-HEURES-SUP-PRIMES",
+      "DEM-BULLETINS-PAIE",
+      "DEM-SAISINE-INSPECTION",
+      "DEM-CONCILIATION",
+      "DEM-SAISINE-TRIBUNAL"
+    ],
+    "source": {
+      "validation_note": "Validation professionnelle signalée par l'utilisateur.",
+      "intitule": "Guide Pratique des Démarches en Droit du Travail et Protection Sociale (Togo) ; Guide et Procédure de Réclamation de Salaire Impayé (Togo)",
+      "pages": "Guide 1, p. 1–2 ; Guide 2, p. 1–4"
+    },
+    "statut": "verified"
+  },
+  {
+    "id": "DEM-HEURES-SUP-PRIMES",
+    "categorie": "remuneration",
+    "titre": "Réclamation d'heures supplémentaires ou de primes non payées",
+    "institution": "Employeur, puis Inspection du travail selon le guide (lieu à confirmer)",
+    "resume": "Comparer les heures travaillées et les majorations indiquées dans le Guide pratique, puis préparer une réclamation écrite avec les éléments de preuve mentionnés.",
+    "etapes": [
+      "Relever les heures effectuées et les éléments de rémunération qui n'auraient pas été versés.",
+      "Le guide indique une durée légale de 40 heures par semaine, une équivalence mensuelle de 173,33 heures et une limite de 20 heures supplémentaires par semaine.",
+      "Comparer les heures relevées aux tranches et taux indiqués dans le tableau du guide.",
+      "Adresser à l'employeur une réclamation écrite et conserver une preuve de remise.",
+      "En cas de désaccord persistant, suivre l'orientation vers l'Inspection du travail mentionnée dans le guide."
+    ],
+    "documents": [
+      "Pointages et plannings signés",
+      "Ordres de mission",
+      "Messages de la hiérarchie demandant le maintien au poste",
+      "Cahier horaire daté",
+      "Bulletins de paie et copie de la réclamation"
+    ],
+    "lieu_a_confirmer": true,
+    "mots_cles": [
+      "heures supplémentaires",
+      "heures sup",
+      "heures supp",
+      "prime",
+      "majoration",
+      "nuit",
+      "dimanche",
+      "jour férié",
+      "travail de nuit",
+      "pas payé",
+      "patron"
+    ],
+    "recours": [
+      "Employeur : réclamation écrite",
+      "Inspection du travail selon le guide (lieu à confirmer)"
+    ],
+    "preuves": [
+      "Pointages",
+      "Plannings signés",
+      "Ordres de mission",
+      "Messages de la hiérarchie demandant le maintien au poste",
+      "Cahier horaire daté"
+    ],
+    "base_legale": [
+      {
+        "texte": "Loi n° 2021-012 du 18 juin 2021 portant Code du travail",
+        "articles": ["180", "186"],
+        "statut": "verified"
+      },
+      {
+        "texte": "Convention Collective Interprofessionnelle du Togo (CCIT, édition exacte à confirmer)",
+        "articles": ["36"],
+        "statut": "verified"
+      }
+    ],
+    "delais": [
+      {
+        "libelle": "Durée légale hebdomadaire indiquée",
+        "valeur": "40 heures par semaine (173,33 heures par mois)",
+        "reference": "Art. 180 CT",
+        "statut": "verified"
+      },
+      {
+        "libelle": "Limite hebdomadaire d'heures supplémentaires indiquée",
+        "valeur": "20 heures par semaine",
+        "reference": "Art. 180 CT",
+        "statut": "verified"
+      },
+      {
+        "libelle": "Taux horaire de calcul indiqué",
+        "valeur": "Salaire mensuel ÷ 173,33",
+        "reference": "Art. 180 CT",
+        "statut": "verified"
+      }
+    ],
+    "tableaux": [
+      {
+        "titre": "Majoration des heures supplémentaires et heures particulières selon le guide",
+        "colonnes": ["Situation décrite", "Taux de majoration"],
+        "lignes": [
+          ["De la 41e à la 48e heure hebdomadaire", "+ 20 %"],
+          ["Au-delà de la 48e heure hebdomadaire", "+ 40 %"],
+          ["Heures de nuit en semaine (de 22 h à 5 h)", "+ 65 %"],
+          ["Dimanche ou jour férié — travail de jour", "+ 65 %"],
+          ["Dimanche ou jour férié — travail de nuit", "+ 100 %"]
+        ],
+        "statut": "verified"
+      }
+    ],
+    "modele_lettre": "A",
+    "fiches_liees": ["DEM-SALAIRE-IMPAYE", "DEM-BULLETINS-PAIE", "DEM-SAISINE-INSPECTION"],
+    "source": {
+      "validation_note": "Validation professionnelle signalée par l'utilisateur.",
+      "intitule": "Guide Pratique des Démarches en Droit du Travail et Protection Sociale (Togo)",
+      "pages": "Guide 1, p. 2"
+    },
+    "statut": "verified"
+  },
+  {
+    "id": "DEM-BULLETINS-PAIE",
+    "categorie": "remuneration",
+    "titre": "Demande des bulletins de paie manquants",
+    "institution": "Employeur (ressources humaines ou comptabilité selon le guide), puis Inspection du travail",
+    "resume": "Identifier les périodes sans bulletin, demander les documents par écrit à l'employeur et conserver la demande pour les preuves ou démarches citées par le guide.",
+    "etapes": [
+      "Lister les mois pour lesquels le bulletin individuel de paie n'a pas été remis.",
+      "Adresser à l'employeur une demande écrite précisant les périodes concernées.",
+      "Conserver la preuve de remise ou d'envoi de la demande.",
+      "Le guide indique qu'en cas de non-remise, le salarié peut ensuite saisir l'Inspection du travail."
+    ],
+    "documents": [
+      "Liste des mois ou périodes concernés",
+      "Copie de la demande écrite",
+      "Preuve de remise ou d'envoi"
+    ],
+    "lieu_a_confirmer": true,
+    "mots_cles": [
+      "bulletin de paie",
+      "bulletin",
+      "fiche de paie",
+      "fiche salaire",
+      "paie",
+      "pas reçu",
+      "employeur",
+      "RH",
+      "comptabilité"
+    ],
+    "recours": [
+      "Employeur : demande écrite",
+      "Inspection du travail selon le guide (lieu à confirmer)"
+    ],
+    "preuves": [
+      "Liste des périodes où le bulletin manque",
+      "Copie de la demande écrite",
+      "Preuve de remise ou d'envoi"
+    ],
+    "base_legale": [
+      {
+        "texte": "Loi n° 2021-012 du 18 juin 2021 portant Code du travail",
+        "articles": ["163", "166"],
+        "statut": "verified"
+      }
+    ],
+    "delais": [],
+    "modele_lettre": "A",
+    "fiches_liees": ["DEM-SALAIRE-IMPAYE", "DEM-HEURES-SUP-PRIMES", "DEM-SAISINE-INSPECTION"],
+    "source": {
+      "validation_note": "Validation professionnelle signalée par l'utilisateur.",
+      "intitule": "Guide Pratique des Démarches en Droit du Travail et Protection Sociale (Togo)",
+      "pages": "Guide 1, p. 1–2"
+    },
+    "statut": "verified"
+  }
+]

@@ -1,0 +1,60 @@
+{
+  "brand": "Droit Pratique Togo — Réseau juridique ouvert",
+  "networks": [
+    {
+      "name": "droit_pratique_togo",
+      "front_man": "accueil",
+      "hocon": "./droit_pratique_togo.network.json",
+      "description": "Information juridique générale au Togo (droit du travail) avec sources citées, délégation entre agents et appel d'un site pair pour les démarches.",
+      "tags": ["legal", "togo", "open-agentic-web"],
+      "sample_queries": [
+        "Mon employeur ne m'a pas payé depuis 3 mois. Que puis-je faire ?",
+        "Quels documents sont utiles pour contester un licenciement ?",
+        "Comment rédiger une lettre de réclamation de salaire impayé ?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.openai.com/v1",
+    "mock": false
+  },
+  "allowed_peers": [
+    "http://localhost:5174"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Le réseau pair Annuaire des démarches n'est contacté qu'après consentement explicite de l'utilisateur. Aucune donnée privée n'est transmise automatiquement."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "droit_pratique_togo",
+    "front_man": "accueil",
+    "available": false,
+    "reason": "Bundle statique MVP ; les capacités ancrées sont exposées comme actions locales du navigateur."
+  },
+  "theme": {
+    "primary": "#163a5f"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "droit_pratique_togo",
+        "front_man": "accueil",
+        "aliases": ["droit_pratique_togo", "accueil"],
+        "url": "droit_pratique_togo"
+      }
+    ],
+    "imports": [],
+    "link_updates": { "mode": "browser-local" }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": true,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  }
+}

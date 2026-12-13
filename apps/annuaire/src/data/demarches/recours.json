@@ -1,0 +1,148 @@
+[
+  {
+    "id": "DEM-SAISINE-INSPECTION",
+    "categorie": "recours",
+    "titre": "Préparer une saisine de l'Inspection du travail",
+    "institution": "Inspection du travail et des lois sociales du lieu d'exécution du travail (lieu à confirmer)",
+    "resume": "Réunir le dossier décrit dans les guides avant de saisir l'Inspection du travail pour un différend individuel. Les modalités et la compétence territoriale restent à confirmer.",
+    "etapes": [
+      "Rédiger un exposé chronologique du différend et chiffrer chaque demande.",
+      "Réunir une pièce d'identité, les copies des demandes adressées à l'employeur et les preuves de leur remise.",
+      "Joindre les documents de travail disponibles et un tableau des sommes ou éléments réclamés.",
+      "Confirmer le lieu et les modalités de dépôt auprès d'une source officielle avant tout déplacement.",
+      "Les guides indiquent que les parties sont convoquées par l'Inspection du travail dans un délai maximal de 15 jours."
+    ],
+    "documents": [
+      "Pièce d'identité",
+      "Exposé écrit du différend et des demandes",
+      "Copies des lettres adressées à l'employeur et preuves de remise",
+      "Contrat, bulletins de paie ou autres preuves d'emploi disponibles",
+      "Tableau chiffré des demandes"
+    ],
+    "lieu_a_confirmer": true,
+    "mots_cles": ["inspection du travail", "saisir inspection", "plainte contre patron", "réclamation travail", "convocation inspection", "litige employeur", "travail", "salaire impayé"],
+    "recours": [
+      "Inspection du travail du lieu d'exécution du travail, selon les guides",
+      "Tribunal du travail après procès-verbal de non-conciliation, selon les guides"
+    ],
+    "preuves": [
+      "Exposé chronologique des faits",
+      "Demandes écrites à l'employeur et preuves de remise",
+      "Preuves d'emploi et de rémunération",
+      "Tableau chiffré de chaque demande"
+    ],
+    "base_legale": [
+      {
+        "texte": "Loi n° 2021-012 du 18 juin 2021 portant Code du travail",
+        "articles": ["276", "277"],
+        "statut": "verified"
+      },
+      {
+        "texte": "Loi n° 2021-012 du 18 juin 2021 portant Code du travail",
+        "articles": ["278", "279", "280"],
+        "statut": "verified"
+      }
+    ],
+    "delais": [
+      {
+        "libelle": "Convocation des parties après saisine de l'Inspection du travail",
+        "valeur": "Dans les 15 jours suivant la saisine ; le Guide pratique précise un délai maximal",
+        "reference": "Art. 277–280 CT selon le Guide de réclamation",
+        "statut": "verified"
+      }
+    ],
+    "fiches_liees": ["DEM-SALAIRE-IMPAYE", "DEM-CONCILIATION", "DEM-SAISINE-TRIBUNAL"],
+    "source": {
+      "validation_note": "Validation professionnelle signalée par l'utilisateur.",
+      "intitule": "Guide Pratique des Démarches en Droit du Travail et Protection Sociale (Togo) ; Guide et Procédure de Réclamation de Salaire Impayé (Togo)",
+      "pages": "Guide 1, p. 1 et 4 ; Guide 2, p. 2 et 4"
+    },
+    "statut": "verified"
+  },
+  {
+    "id": "DEM-CONCILIATION",
+    "categorie": "recours",
+    "titre": "Se préparer à une conciliation devant l'Inspection du travail",
+    "institution": "Inspecteur du travail et des lois sociales (lieu à confirmer)",
+    "resume": "Préparer les demandes et les pièces pour la séance décrite par les guides, puis conserver le procès-verbal correspondant à l'issue de la conciliation.",
+    "etapes": [
+      "Vérifier sur la convocation la date, le lieu et les pièces demandées.",
+      "Présenter un décompte clair des demandes et classer les documents utiles.",
+      "En cas d'accord total ou partiel, les guides indiquent qu'un procès-verbal est dressé ; le Guide pratique mentionne une ordonnance pour lui donner force exécutoire.",
+      "En cas d'échec ou de défaut de comparution de l'employeur, les guides mentionnent un procès-verbal de non-conciliation, à conserver pour la suite."
+    ],
+    "documents": ["Convocation", "Pièce d'identité", "Pièces relatives aux demandes", "Décompte chiffré", "Procès-verbal remis à l'issue de la séance"],
+    "lieu_a_confirmer": true,
+    "mots_cles": ["conciliation", "accord inspection", "procès-verbal", "PV conciliation", "non-conciliation", "patron ne vient pas", "employeur absent"],
+    "recours": [
+      "Inspection du travail : séance amiable décrite par les guides",
+      "Tribunal du travail après procès-verbal de non-conciliation, selon le Guide de réclamation"
+    ],
+    "preuves": ["Convocation", "Documents et décompte présentés", "Procès-verbal de conciliation ou de non-conciliation"],
+    "base_legale": [
+      {
+        "texte": "Loi n° 2021-012 du 18 juin 2021 portant Code du travail",
+        "articles": ["279"],
+        "statut": "verified"
+      },
+      {
+        "texte": "Loi n° 2021-012 du 18 juin 2021 portant Code du travail",
+        "articles": ["280", "281"],
+        "statut": "verified"
+      }
+    ],
+    "delais": [
+      {
+        "libelle": "Convocation à la conciliation",
+        "valeur": "Dans les 15 jours suivant la saisine, selon les guides",
+        "reference": "Art. 277–280 CT selon le Guide de réclamation",
+        "statut": "verified"
+      }
+    ],
+    "fiches_liees": ["DEM-SAISINE-INSPECTION", "DEM-SAISINE-TRIBUNAL", "DEM-SALAIRE-IMPAYE"],
+    "source": {
+      "validation_note": "Validation professionnelle signalée par l'utilisateur.",
+      "intitule": "Guide Pratique des Démarches en Droit du Travail et Protection Sociale (Togo) ; Guide et Procédure de Réclamation de Salaire Impayé (Togo)",
+      "pages": "Guide 1, p. 4 ; Guide 2, p. 2 et 4"
+    },
+    "statut": "verified"
+  },
+  {
+    "id": "DEM-SAISINE-TRIBUNAL",
+    "categorie": "recours",
+    "titre": "Saisine du Tribunal du travail après une non-conciliation",
+    "institution": "Greffe du Tribunal du travail du lieu de travail selon le guide (lieu à confirmer)",
+    "resume": "Le Guide de réclamation décrit la saisine du greffe après une conciliation absente ou échouée et rapporte la gratuité de la procédure pour le travailleur.",
+    "etapes": [
+      "Conserver le procès-verbal de non-conciliation ou la pièce constatant l'échec de la conciliation.",
+      "Le guide décrit une saisine du greffe par déclaration orale ou requête écrite.",
+      "Confirmer le lieu et les modalités auprès du greffe ou d'une source officielle avant de déposer une demande.",
+      "Le guide indique que la procédure devant le Tribunal du travail et la Cour d'appel est gratuite pour le travailleur et rapporte une assistance judiciaire pour l'exécution des décisions."
+    ],
+    "documents": ["Procès-verbal de non-conciliation", "Requête écrite éventuelle", "Pièces relatives au différend"],
+    "lieu_a_confirmer": true,
+    "mots_cles": ["tribunal du travail", "greffe", "tribunal", "non-conciliation", "PV", "procédure gratuite", "saisir tribunal", "patron"],
+    "recours": ["Tribunal du travail après l'étape de conciliation décrite par les guides"],
+    "preuves": ["Procès-verbal de non-conciliation", "Pièces relatives aux demandes présentées"],
+    "base_legale": [
+      {
+        "texte": "Loi n° 2021-012 du 18 juin 2021 portant Code du travail",
+        "articles": ["280", "281"],
+        "statut": "verified"
+      },
+      {
+        "texte": "Loi n° 2021-012 du 18 juin 2021 portant Code du travail",
+        "articles": ["281–291"],
+        "statut": "verified"
+      }
+    ],
+    "delais": [],
+    "fiches_liees": ["DEM-SAISINE-INSPECTION", "DEM-CONCILIATION", "DEM-SALAIRE-IMPAYE"],
+    "source": {
+      "validation_note": "Validation professionnelle signalée par l'utilisateur.",
+      "intitule": "Guide Pratique des Démarches en Droit du Travail et Protection Sociale (Togo) ; Guide et Procédure de Réclamation de Salaire Impayé (Togo)",
+      "pages": "Guide 1, p. 1–2 ; Guide 2, p. 2 et 4"
+    },
+    "statut": "verified"
+  }
+]

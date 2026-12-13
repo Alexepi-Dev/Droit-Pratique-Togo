@@ -1,0 +1,22 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Annuaire des démarches Togo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2a946f"/>
+      <stop offset="100%" stop-color="#165c45"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg)"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 14v6" stroke="#f0d06a" stroke-width="2.4"/>
+    <path d="M20 22h24" stroke="#eef8f3" stroke-width="2.2"/>
+    <path d="M32 20v26" stroke="#eef8f3" stroke-width="2.2"/>
+    <path d="M23 50h18" stroke="#f0d06a" stroke-width="2.6"/>
+    <path d="M20 22l-7 14" stroke="#d8ece5" stroke-width="2"/>
+    <path d="M20 22l7 14" stroke="#d8ece5" stroke-width="2"/>
+    <path d="M44 22l-7 14" stroke="#d8ece5" stroke-width="2"/>
+    <path d="M44 22l7 14" stroke="#d8ece5" stroke-width="2"/>
+    <path d="M11 36c0 4 4 7 9 7s9-3 9-7H11Z" fill="#f0d06a" fill-opacity="0.2" stroke="#f0d06a" stroke-width="1.8"/>
+    <path d="M35 36c0 4 4 7 9 7s9-3 9-7H35Z" fill="#f0d06a" fill-opacity="0.2" stroke="#f0d06a" stroke-width="1.8"/>
+    <circle cx="32" cy="20" r="2.4" fill="#f0d06a"/>
+  </g>
+</svg>

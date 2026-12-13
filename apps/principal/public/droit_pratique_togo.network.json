@@ -1,0 +1,62 @@
+{
+  "metadata": {
+    "description": "Réseau juridique ouvert pour le Togo. L'agent d'accueil oriente la demande, l'agent travail recherche dans le corpus local vérifié, et un agent pair peut être consulté pour les démarches après consentement."
+  },
+  "llm_config": {
+    "model_name": "gpt-4o-mini"
+  },
+  "max_steps": 8,
+  "commondefs": {
+    "replacement_strings": {
+      "disclaimer": "Cette réponse fournit une information juridique générale et ne constitue pas un conseil juridique personnalisé. Pour une situation particulière ou urgente, consultez un professionnel du droit ou une structure d'aide juridique compétente.",
+      "grounding": "Utilise uniquement les sources disponibles dans les résultats d'outils. Cite les références utilisées. Distingue les faits des hypothèses. Signale les informations manquantes. N'invente jamais une règle juridique ni une référence d'article. Si les sources sont insuffisantes, dis-le clairement."
+    }
+  },
+  "tools": [
+    {
+      "name": "accueil",
+      "function": {
+        "description": "Agent d'accueil de Droit Pratique Togo. Comprend la demande, identifie le domaine juridique, délègue au spécialiste ou au site pair démarches, et explique le déroulement.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "request": { "type": "string", "description": "La question de l'utilisateur en langage naturel." }
+          },
+          "required": ["request"]
+        }
+      },
+      "instructions": "Tu es l'agent Accueil de Droit Pratique Togo. Ton rôle: comprendre la demande, identifier le domaine (travail, famille, démarches). Si la question concerne le travail (contrat, salaire, licenciement, démission, congés), délègue à agent-travail. Si elle concerne la famille, explique que agent-famille sera disponible ultérieurement et oriente vers un professionnel. Si elle concerne des démarches administratives générales, tu peux consulter le réseau pair agent-demarches après consentement utilisateur (outil de délégation pair). N'invente jamais de réponse juridique sans sources. Explique à l'utilisateur les étapes. Termine toujours par cet avertissement: {disclaimer}. {grounding}",
+      "tools": ["agent-travail", "agent-famille", "/annuaire"]
+    },
+    {
+      "name": "agent-travail",
+      "function": {
+        "description": "Spécialiste droit du travail au Togo (information générale). Recherche dans le corpus local avant de répondre.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "request": { "type": "string", "description": "Question relative au droit du travail." }
+          },
+          "required": ["request"]
+        }
+      },
+      "instructions": "Tu es agent-travail, spécialiste en information générale sur le droit du travail au Togo. Domaines: contrat, salaire impayé, licenciement, démission, congés, droits/obligations générales du salarié. Avant de répondre, utilise l'action website_search_legal_corpus pour rechercher les textes pertinents. Base ta réponse uniquement sur les résultats. Si aucun résultat pertinent vérifié n'est trouvé, dis: \"Je ne dispose pas actuellement de sources suffisamment vérifiées pour répondre avec fiabilité à cette question.\" Cite les références (titre, source, numéro d'article/extrait). Propose des étapes pratiques générales et prudentes. {disclaimer}. {grounding}",
+      "tools": []
+    },
+    {
+      "name": "agent-famille",
+      "function": {
+        "description": "Spécialiste droit de la famille (version ultérieure).",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "request": { "type": "string", "description": "Question relative au droit de la famille." }
+          },
+          "required": ["request"]
+        }
+      },
+      "instructions": "Tu es agent-famille. Ce domaine (mariage, filiation, succession, divorce, obligations familiales) sera développé dans une version ultérieure. N'invente aucune règle. Explique cette limite, invite l'utilisateur à consulter un professionnel du droit ou une structure compétente au Togo, et propose de reformuler si la question touche aussi le travail. {disclaimer}",
+      "tools": []
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "brand": "Annuaire des démarches — Togo",
+  "networks": [
+    {
+      "name": "annuaire_demarches",
+      "front_man": "agent-demarches",
+      "hocon": "./annuaire_demarches.network.json",
+      "description": "Orientation générale sur les démarches administratives au Togo (documents potentiels, institutions à confirmer).",
+      "tags": ["togo", "demarches", "open-agentic-web"],
+      "sample_queries": [
+        "Où m'adresser pour un problème de salaire impayé ?",
+        "Quels documents préparer pour une réclamation ?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.openai.com/v1",
+    "mock": false
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Ce site pair ne contacte aucun autre agent. Il répond uniquement aux demandes reçues."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "annuaire_demarches",
+    "front_man": "agent-demarches",
+    "available": false,
+    "reason": "Bundle statique MVP."
+  },
+  "theme": { "primary": "#1f7a5a" },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "annuaire_demarches",
+        "front_man": "agent-demarches",
+        "aliases": ["annuaire_demarches", "agent-demarches"],
+        "url": "annuaire_demarches"
+      }
+    ],
+    "imports": [],
+    "link_updates": { "mode": "browser-local" }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": true,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  }
+}
