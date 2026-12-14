@@ -32,6 +32,8 @@ node scripts/set-peer-origin.mjs https://votre-projet.vercel.app
 
 Puis poussez les changements GitHub; Vercel redéploiera le projet. L'application utilise le chemin `/annuaire` pour contacter le site pair.
 
+Pour déployer uniquement l'Annuaire dans un projet Vercel distinct, choisissez `apps/annuaire` comme **Root Directory**. Dans ce cas, laissez le chemin de base par défaut (`/`) : les fichiers de l'application sont servis à la racine du domaine. Le chemin `/annuaire/` est réservé au mode multi-services décrit ci-dessus.
+
 ## 4) Variables d'environnement (Vercel)
 
 À configurer dans **Vercel > Project > Settings > Environment Variables**.

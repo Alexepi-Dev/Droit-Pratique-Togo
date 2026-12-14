@@ -153,10 +153,10 @@ function HomePage() {
               <h2 className="font-semibold text-ink text-lg">Fichiers publics</h2>
               <p className="mt-2 text-sm text-ink-muted leading-relaxed">Manifest et définition réseau publiés pour la découverte inter-agents :</p>
               <div className="mt-4 flex flex-col gap-2 text-sm">
-                <a href="/agent-manifest.json" className="inline-flex items-center gap-2 text-brand hover:underline font-medium">
+                <a href={`${import.meta.env.BASE_URL}agent-manifest.json`} className="inline-flex items-center gap-2 text-brand hover:underline font-medium">
                   agent-manifest.json <ExternalLink size={14} aria-hidden="true" />
                 </a>
-                <a href="/annuaire_demarches.network.json" className="inline-flex items-center gap-2 text-brand hover:underline font-medium">
+                <a href={`${import.meta.env.BASE_URL}annuaire_demarches.network.json`} className="inline-flex items-center gap-2 text-brand hover:underline font-medium">
                   annuaire_demarches.network.json <ExternalLink size={14} aria-hidden="true" />
                 </a>
               </div>

@@ -4,7 +4,7 @@ import tailwindcss from "@tailwindcss/vite";
 import path from "node:path";
 
 export default defineConfig(({ command }) => ({
-  base: command === "build" ? "/annuaire/" : "/",
+  base: command === "build" ? process.env.VITE_BASE_PATH || "/" : "/",
   plugins: [react(), tailwindcss()],
   resolve: { alias: { "@": path.resolve(__dirname, "src") } },
   server: {
