@@ -47,7 +47,7 @@ function getPeerOrigin(): string {
     const o = window.location.origin;
     if (o.includes("5173")) return o.replace("5173", "5174");
     if (o.includes("4173")) return o.replace("4173", "4174");
-    return new URL("/annuaire", o).toString();
+    return "https://droit-pratique-togo.vercel.app";
   }
   return "";
 }

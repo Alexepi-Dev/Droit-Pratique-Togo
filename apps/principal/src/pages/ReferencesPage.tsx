@@ -14,12 +14,10 @@ const statusFilterOptions: { value: "all" | VerificationStatus; label: string }[
   { value: "all", label: "Tous les statuts" },
   { value: "verified", label: "Vérifiés" },
   { value: "to_verify", label: "À vérifier" },
-  { value: "demo", label: "Démo fictif" },
 ];
 
 export function ReferencesPage() {
-  const corpora = useMemo(() => getAllCorpora(), []);
-  const [showDemo, setShowDemo] = useState(true);
+  const corpora = useMemo(() => getAllCorpora().filter((corpus) => corpus.jurisdiction !== "Démo"), []);
   const [query, setQuery] = useState("");
   const [statusFilter, setStatusFilter] = useState<"all" | VerificationStatus>("all");
   const [openRefs, setOpenRefs] = useState<Record<string, boolean>>({});
@@ -27,7 +25,6 @@ export function ReferencesPage() {
   const q = query.trim().toLowerCase();
 
   const filtered = corpora
-    .filter((c) => showDemo || c.jurisdiction !== "Démo")
     .map((corpus) => {
       const references = corpus.references.filter((ref) => {
         if (statusFilter !== "all" && ref.verification_status !== statusFilter) return false;
@@ -66,7 +63,7 @@ export function ReferencesPage() {
       </div>
 
       <div className="bg-surface border border-line rounded-2xl p-4 mb-6 shadow-sm">
-        <div className="grid sm:grid-cols-[1fr_auto_auto] gap-3 items-end">
+        <div className="grid sm:grid-cols-[1fr_auto] gap-3 items-end">
           <label className="block">
             <span className="block text-sm font-medium text-ink mb-1.5">Rechercher dans le corpus</span>
             <div className="relative">
@@ -79,10 +76,6 @@ export function ReferencesPage() {
             <select value={statusFilter} onChange={(e) => setStatusFilter(e.target.value as "all" | VerificationStatus)} className="w-full px-3 py-2.5 border border-line-strong rounded-xl bg-surface text-ink min-w-[180px]">
               {statusFilterOptions.map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}
             </select>
-          </label>
-          <label className="inline-flex items-center gap-3 text-sm text-ink bg-surface-alt border border-line rounded-xl px-4 py-2.5 self-end">
-            <input type="checkbox" checked={showDemo} onChange={(e) => setShowDemo(e.target.checked)} className="rounded border-line text-brand focus:ring-gold" />
-            <span>Afficher la démo</span>
           </label>
         </div>
         <div className="mt-3 flex gap-3 text-xs">

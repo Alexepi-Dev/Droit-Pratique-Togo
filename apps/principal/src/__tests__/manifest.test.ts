@@ -19,6 +19,7 @@ describe("manifest et réseau (conformité MVP de base)", () => {
     expect(manifest.peer_policy.mode).toBe("closed");
     expect(manifest.allowed_peers.length).toBeGreaterThan(0);
     expect(new Set(manifest.allowed_peers).size).toBe(manifest.allowed_peers.length);
+    expect(manifest.allowed_peers).toContain("https://droit-pratique-togo.vercel.app");
   });
 
   it("network contient les agents attendus avec schémas", () => {

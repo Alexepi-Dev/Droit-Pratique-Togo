@@ -5,7 +5,7 @@ import { RecherchePage } from "./pages/RecherchePage";
 
 const principalSiteUrl =
   import.meta.env.VITE_DROIT_PRATIQUE_URL ||
-  (import.meta.env.DEV ? "http://localhost:5173" : typeof window !== "undefined" ? window.location.origin : undefined);
+  "https://droit-pratique-togo-pvgw.vercel.app/";
 
 function LogoMark({ className = "w-10 h-10" }: { className?: string }) {
   return (

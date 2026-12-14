@@ -27,7 +27,7 @@ function getPeerOrigin(): string {
     const port = window.location.port === "4173" ? "4174" : "5174";
     return `${window.location.protocol}//${window.location.hostname}:${port}`;
   }
-  return new URL("/annuaire", window.location.origin).toString();
+  return "https://droit-pratique-togo.vercel.app";
 }
 
 export function NetworkPage() {
@@ -130,6 +130,9 @@ export function NetworkPage() {
                   <ul className="mt-2 flex flex-wrap gap-2">
                     {allowedPeers.map((peer) => {
                       const href = getSafePeerUrl(peer);
+                      const label = href && new URL(href).origin === "https://droit-pratique-togo.vercel.app"
+                        ? "Annuaire des démarches — Togo"
+                        : peer;
                       return (
                         <li key={peer} className="max-w-full">
                           {href ? (
@@ -137,10 +140,10 @@ export function NetworkPage() {
                               href={href}
                               target="_blank"
                               rel="noopener noreferrer"
-                              aria-label={`Ouvrir le site pair ${peer} dans un nouvel onglet`}
+                              aria-label={`Ouvrir le site pair ${label} (${peer}) dans un nouvel onglet`}
                               className="inline-flex max-w-full items-center gap-2 rounded-lg border border-line bg-surface-alt px-3 py-2 text-xs text-ink-muted break-all transition-colors hover:border-brand hover:bg-brand-light hover:text-brand focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
                             >
-                              <span>{peer}</span>
+                              <span>{label}</span>
                               <ExternalLink size={13} className="shrink-0" aria-hidden="true" />
                             </a>
                           ) : (

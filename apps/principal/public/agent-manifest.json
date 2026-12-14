@@ -19,7 +19,7 @@
     "mock": false
   },
   "allowed_peers": [
-    "http://localhost:5174"
+    "https://droit-pratique-togo.vercel.app"
   ],
   "peer_policy": {
     "mode": "closed",
